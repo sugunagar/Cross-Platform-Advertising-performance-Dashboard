@@ -61,7 +61,7 @@ All four core metrics are calculated with `SAFE_DIVIDE` so a zero denominator re
 
 No totals are stated here — run the verification queries at the end of `Unified_Query.sql` against the live table for current spend, impressions, clicks, and conversions by platform.
 
-## 📸 Dashboard Screenshot
+## 📸 Dashboard
 
 The Looker Studio dashboard built on `unified_ads_performance` is live at the link at the top of this README.
 
